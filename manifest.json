@@ -1,0 +1,12 @@
+{
+  "name": "2048",
+  "short_name": "2048",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#2c3e50",
+  "theme_color": "#2c3e50",
+  "description": "Jeu 2048 jouable hors-ligne",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

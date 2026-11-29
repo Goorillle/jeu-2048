@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#2c3e50">
+<title>2048</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>2048</h1>
+    <div class="scores">
+      <div class="score-box"><span>Score</span><span id="score">0</span></div>
+      <div class="score-box"><span>Record</span><span id="best">0</span></div>
+    </div>
+  </div>
+  <p class="subtitle">Fusionne les tuiles pour atteindre <b>2048</b> !</p>
+  <div class="controls">
+    <button id="new-game">Nouvelle partie</button>
+  </div>
+  <div class="board" id="board"></div>
+  <p class="hint">Flèches au clavier, ou glisse avec le doigt / la souris.</p>
+  <div class="overlay hidden" id="overlay">
+    <div class="overlay-msg" id="overlay-msg"></div>
+    <button id="retry">Rejouer</button>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
